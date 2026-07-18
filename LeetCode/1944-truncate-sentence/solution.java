@@ -1,13 +1,14 @@
 class Solution {
     public String truncateSentence(String s, int k) {
-        String N="";
-        String[] a=s.split(" ");
-        for(int i=0;i<k;i++){
-            N=N+a[i]+" ";
-            
-
+        int c=0;
+        for(int i=0;i<s.length();i++){
+            if(s.charAt(i)==' '){
+                c+=1;
+            }
+            if(c==k){
+                return s.substring(0,i);
+            }
         }
-        return N.trim();
-        
-    }
+        return s;
+    }   
 }
