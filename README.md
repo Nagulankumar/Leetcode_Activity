@@ -43,10 +43,6 @@ B.E. Computer Science and Engineering with AIML specialization, VSB Engineering 
 | 🔴 Hard | 0 |
 | **Total** | **3** |
 
-**Goal: 25 problems**
-
-`███░░░░░░░░░░░░░░░░░░░░░░` **3 / 25 (12%)**
-
 ---
 
 ## ✅ Solved Problems
